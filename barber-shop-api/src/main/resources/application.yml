@@ -1,0 +1,48 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: barber-shop-api
+  
+  security:
+    enabled: false
+  
+  datasource:
+    url: jdbc:postgresql://localhost:5432/barbershop
+    username: postgres
+    password: password
+    driver-class-name: org.postgresql.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+  
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+stripe:
+  secret-key: ${STRIPE_SECRET_KEY:sk_test_...}
+  publishable-key: ${STRIPE_PUBLISHABLE_KEY:pk_test_...}
+
+jwt:
+  secret: ${JWT_SECRET:barbershopSecretKey2024}
+  expiration: 86400000
+
+app:
+  cors:
+    allowed-origins: http://localhost:3000

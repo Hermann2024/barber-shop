@@ -1,0 +1,22 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="400" fill="#F8F9FA"/>
+  
+  <!-- Product Icon -->
+  <g transform="translate(150, 120)">
+    <circle cx="50" cy="50" r="50" fill="#2ECC71"/>
+    <text x="50" y="60" font-family="Arial, sans-serif" font-size="40" fill="white" text-anchor="middle">🪑</text>
+  </g>
+  
+  <!-- Brand -->
+  <text x="200" y="280" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2C3E50" text-anchor="middle">Takara Belmont</text>
+  
+  <!-- Product Name -->
+  <text x="200" y="310" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2C3E50" text-anchor="middle">Fauteuil Coiffeur</text>
+  
+  <!-- Category -->
+  <text x="200" y="335" font-family="Arial, sans-serif" font-size="14" fill="#7F8C8D" text-anchor="middle">Équipement - Professionnel</text>
+  
+  <!-- Price -->
+  <text x="200" y="360" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#27AE60" text-anchor="middle">1299.99€</text>
+</svg>
